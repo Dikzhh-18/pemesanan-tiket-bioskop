@@ -6,7 +6,7 @@
  * HEADER UTAMA : bioskop.h
  * Proyek Besar : Sistem Pemesanan Tiket Bioskop & Pemilihan Kursi Visual
  * Nama         : Diko Solehandro Hadiatmaja (NIM 40040326630040)
- * Kelas / Kel  : B Teori / Kelompok 3
+ * Kelas / Kel  : B Praktek
  * Program Studi: D4 Teknologi Rekayasa Otomasi - Sekolah Vokasi UNDIP
  * ============================================================================
  */
