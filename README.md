@@ -12,7 +12,7 @@ Aplikasi berbasis konsol (CLI) dalam bahasa pemrograman **C** yang mensimulasika
 | :--- | :--- |
 | **Nama Mahasiswa** | Diko Solehandro Hadiatmaja |
 | **NIM** | 40040326630040 |
-| **Kelas / Kelompok** | B Praktek|
+| **Kelas** | B Praktek|
 | **Program Studi** | D4 Teknologi Rekayasa Otomasi – Sekolah Vokasi UNDIP |
 | **Mata Kuliah** | Praktikum Algoritma dan Pemrograman (Modul 7 – Proyek Besar) |
 
