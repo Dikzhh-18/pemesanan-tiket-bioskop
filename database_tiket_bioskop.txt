@@ -1,0 +1,5 @@
+TIX-101|Diko Solehandro|1|Interstellar: IMAX Re-Release|14:30 WIB|B3,B4|2|Reguler|100000|0
+TIX-102|Raka Pratama|3|Oppenheimer|19:30 WIB|A5|1|Mahasiswa (-15%)|34000|1
+TIX-103|Aditya Mardohar|1|Interstellar: IMAX Re-Release|14:30 WIB|C4,C5|2|Mahasiswa (-15%)|85000|1
+TIX-104|Salsabila Azzahra|2|Dune: Part Two|17:00 WIB|C6,C7|2|Weekend (+10rb)|110000|0
+TIX-105|Nadia Putri|2|Dune: Part Two|17:00 WIB|D2,D3,D4|3|Reguler|135000|0
